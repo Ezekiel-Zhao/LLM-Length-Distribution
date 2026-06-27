@@ -1,0 +1,25 @@
+# Data
+data/
+*.csv
+*.jsonl
+*.parquet
+
+# Results (keep structure, not content)
+results/*.csv
+results/*.json
+
+# Plots
+plots/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
